@@ -1,0 +1,138 @@
+octave:16> run_full
+=== environment ===
+GNU Octave 11.3.0
+nansum available: 1
+
+=== [1] MonteCarloLight: 1e7 packets ===
+
+Progress:
+0.01% of photons launched
+Estimated Time Remaining: Estimating1% of photons launched
+Estimated Time Remaining: 25463516.55 s2.0773% of photons launched
+Estimated Time Remaining: 2327.5326 s3.0027% of photons launched
+Estimated Time Remaining: 2358.2172 s4.0014% of photons launched
+Estimated Time Remaining: 2210.9854 s5.0034% of photons launched
+Estimated Time Remaining: 2133.7858 s6.0026% of photons launched
+Estimated Time Remaining: 2004.3737 s7.0028% of photons launched
+Estimated Time Remaining: 2000.9605 s8.0013% of photons launched
+Estimated Time Remaining: 1970.7673 s9.0027% of photons launched
+Estimated Time Remaining: 1947.5059 s10.0017% of photons launched
+Estimated Time Remaining: 1921.2569 s11.0017% of photons launched
+Estimated Time Remaining: 1892.4582 s12.0006% of photons launched
+Estimated Time Remaining: 1865.5058 s13.0015% of photons launched
+Estimated Time Remaining: 1850.2882 s14.0001% of photons launched
+Estimated Time Remaining: 1837.4141 s15.0018% of photons launched
+Estimated Time Remaining: 1824.9594 s16.0032% of photons launched
+Estimated Time Remaining: 1818.7181 s17.0017% of photons launched
+Estimated Time Remaining: 1819.548 s18.0017% of photons launched
+Estimated Time Remaining: 1803.6194 s19.0023% of photons launched
+Estimated Time Remaining: 1787.1056 s20.0034% of photons launched
+Estimated Time Remaining: 1774.2332 s21.0012% of photons launched
+Estimated Time Remaining: 1751.612 s22.0025% of photons launched
+Estimated Time Remaining: 1727.5347 s23.0016% of photons launched
+Estimated Time Remaining: 2133.1233 s24.0017% of photons launched
+Estimated Time Remaining: 2074.5161 s25.0013% of photons launched
+Estimated Time Remaining: 2021.8629 s26.0026% of photons launched
+Estimated Time Remaining: 1983.0636 s27.002% of photons launched
+Estimated Time Remaining: 1943.8461 s28.0016% of photons launched
+Estimated Time Remaining: 1907.6691 s29.0006% of photons launched
+Estimated Time Remaining: 1872.1069 s30.0016% of photons launched
+Estimated Time Remaining: 1837.8353 s31.0003% of photons launched
+Estimated Time Remaining: 1803.1742 s32.0035% of photons launched
+Estimated Time Remaining: 1767.8847 s33.0039% of photons launched
+Estimated Time Remaining: 1723.6001 s34.0022% of photons launched
+Estimated Time Remaining: 1682.4224 s35.0011% of photons launched
+Estimated Time Remaining: 1650.0074 s36.0023% of photons launched
+Estimated Time Remaining: 1617.5554 s37.0041% of photons launched
+Estimated Time Remaining: 1587.4562 s38.0027% of photons launched
+Estimated Time Remaining: 1558.8596 s39.0014% of photons launched
+Estimated Time Remaining: 1530.2918 s40.0029% of photons launched
+Estimated Time Remaining: 1501.9127 s41.0015% of photons launched
+Estimated Time Remaining: 1472.2959 s42.001% of photons launched
+Estimated Time Remaining: 1444.4879 s43.0016% of photons launched
+Estimated Time Remaining: 1417.7947 s44.0014% of photons launched
+Estimated Time Remaining: 1385.7917 s45.003% of photons launched
+Estimated Time Remaining: 1352.5252 s46.0004% of photons launched
+Estimated Time Remaining: 1319.7309 s47.004% of photons launched
+Estimated Time Remaining: 1286.6446 s48.0027% of photons launched
+Estimated Time Remaining: 1253.892 s49.0009% of photons launched
+Estimated Time Remaining: 1221.6328 s50.001% of photons launched
+Estimated Time Remaining: 1190.1434 s51.0031% of photons launched
+Estimated Time Remaining: 1159.0384 s52.003% of photons launched
+Estimated Time Remaining: 1128.7122 s53.0031% of photons launched
+Estimated Time Remaining: 1098.7821 s54.0024% of photons launched
+Estimated Time Remaining: 1069.6301 s55.0033% of photons launched
+Estimated Time Remaining: 1041.8255 s56.0036% of photons launched
+Estimated Time Remaining: 1014.882 s57.0017% of photons launched
+Estimated Time Remaining: 988.2626 s58.0022% of photons launched
+Estimated Time Remaining: 982.9619 s59.0026% of photons launched
+Estimated Time Remaining: 957.213 s60.0015% of photons launched
+Estimated Time Remaining: 933.4111 s61.001% of photons launched
+Estimated Time Remaining: 906.5093 s62.0037% of photons launched
+Estimated Time Remaining: 880.3407 s63.0015% of photons launched
+Estimated Time Remaining: 853.8648 s64.0024% of photons launched
+Estimated Time Remaining: 827.5653 s65.0019% of photons launched
+Estimated Time Remaining: 801.7181 s66.0009% of photons launched
+Estimated Time Remaining: 777.6681 s67% of photons launched
+Estimated Time Remaining: 753.3715 s68.0002% of photons launched
+Estimated Time Remaining: 729.5445 s69.0044% of photons launched
+Estimated Time Remaining: 705.1393 s70.0032% of photons launched
+Estimated Time Remaining: 680.9489 s71.0034% of photons launched
+Estimated Time Remaining: 656.7098 s72.0007% of photons launched
+Estimated Time Remaining: 633.2656 s73.0033% of photons launched
+Estimated Time Remaining: 610.0675 s74.0004% of photons launched
+Estimated Time Remaining: 586.5472 s75.0026% of photons launched
+Estimated Time Remaining: 562.95 s76.0021% of photons launched
+Estimated Time Remaining: 539.7716 s77.0016% of photons launched
+Estimated Time Remaining: 516.4947 s78.0035% of photons launched
+Estimated Time Remaining: 493.5613 s79.0033% of photons launched
+Estimated Time Remaining: 470.9275 s80.0042% of photons launched
+Estimated Time Remaining: 448.2252 s81.0006% of photons launched
+Estimated Time Remaining: 425.8553 s82.0006% of photons launched
+Estimated Time Remaining: 403.4931 s83.0012% of photons launched
+Estimated Time Remaining: 381.2147 s84.0015% of photons launched
+Estimated Time Remaining: 359.0792 s85.0042% of photons launched
+Estimated Time Remaining: 337.0199 s86.0006% of photons launched
+Estimated Time Remaining: 315.2888 s87.0018% of photons launched
+Estimated Time Remaining: 293.8721 s88.0019% of photons launched
+Estimated Time Remaining: 272.8091 s89.0016% of photons launched
+Estimated Time Remaining: 251.7033 s90.0026% of photons launched
+Estimated Time Remaining: 230.7633 s91.0029% of photons launched
+Estimated Time Remaining: 209.6092 s92.0007% of photons launched
+Estimated Time Remaining: 188.624 s93.0017% of photons launched
+Estimated Time Remaining: 167.6954 s94.0005% of photons launched
+Estimated Time Remaining: 146.8118 s95.0026% of photons launched
+Estimated Time Remaining: 125.8416 s96.002% of photons launched
+Estimated Time Remaining: 104.9191 s97.0016% of photons launched
+Estimated Time Remaining: 83.9671 s98.001% of photons launched
+Estimated Time Remaining: 62.8871 s99.0037% of photons launched
+Estimated Time Remaining: 41.8429 s100% of photons launched
+Estimated Time Remaining: 20.969 s
+Simulation Time: 2123.5511 s
+PASS in 2123.6 s
+  grid 1001 x 601 | peak fractional transport 341 [1/mm^2]
+  interpolated at 532 nm: absorption 0.2985 /mm, scattering 10.32 /mm, g 0.89 (dimensionless)
+  => peak fluence rate at 1 mW: 341 mW/mm^2
+
+=== [2] HeatDiffusionLight: 10 mW, 60 s on ===
+
+Progress:
+t=0 out of 120 st=0 out of 120 st=1 out of 120 st=2 out of 120 st=3 out of 120 st=4 out of 120 st=5 out of 120 st=6 out of 120 st=7 out of 120 st=8 out of 120 st=9 out of 120 st=10 out of 120 st=11 out of 120 st=12 out of 120 st=13 out of 120 st=14 out of 120 st=15 out of 120 st=16 out of 120 st=17 out of 120 st=18 out of 120 st=19 out of 120 st=20 out of 120 st=21 out of 120 st=22 out of 120 st=23 out of 120 st=24 out of 120 st=25 out of 120 st=26 out of 120 st=27 out of 120 st=28 out of 120 st=29 out of 120 st=30 out of 120 st=31 out of 120 st=32 out of 120 st=33 out of 120 st=34 out of 120 st=35 out of 120 st=36 out of 120 st=37 out of 120 st=38 out of 120 st=39 out of 120 st=40 out of 120 st=41 out of 120 st=42 out of 120 st=43 out of 120 st=44 out of 120 st=45 out of 120 st=46 out of 120 st=47 out of 120 st=48 out of 120 st=49 out of 120 st=50 out of 120 st=51 out of 120 st=52 out of 120 st=53 out of 120 st=54 out of 120 st=55 out of 120 st=56 out of 120 st=57 out of 120 st=58 out of 120 st=59 out of 120 st=60 out of 120 st=61 out of 120 st=62 out of 120 st=63 out of 120 st=64 out of 120 st=65 out of 120 st=66 out of 120 st=67 out of 120 st=68 out of 120 st=69 out of 120 st=70 out of 120 st=71 out of 120 st=72 out of 120 st=73 out of 120 st=74 out of 120 st=75 out of 120 st=76 out of 120 st=77 out of 120 st=78 out of 120 st=79 out of 120 st=80 out of 120 st=81 out of 120 st=82 out of 120 st=83 out of 120 st=84 out of 120 st=85 out of 120 st=86 out of 120 st=87 out of 120 st=88 out of 120 st=89 out of 120 st=90 out of 120 st=91 out of 120 st=92 out of 120 st=93 out of 120 st=94 out of 120 st=95 out of 120 st=96 out of 120 st=97 out of 120 st=98 out of 120 st=99 out of 120 st=100 out of 120 st=101 out of 120 st=102 out of 120 st=103 out of 120 st=104 out of 120 st=105 out of 120 st=106 out of 120 st=107 out of 120 st=108 out of 120 st=109 out of 120 st=110 out of 120 st=111 out of 120 st=112 out of 120 st=113 out of 120 st=114 out of 120 st=115 out of 120 st=116 out of 120 st=117 out of 120 st=118 out of 120 st=119 out of 120 sPASS in 366.5 s
+  peak ABSOLUTE temperature: 40.667 degC
+  peak temperature RISE:     3.667 degC
+
+=== [3] LightHeatPlotter (expected to fail without Image Processing Toolbox) ===
+FAIL (not fatal): 'makecform' undefined near line 551, column 12
+
+The 'makecform' function belongs to the 'image' package indexed in Octave
+Packages at <https://packages.octave.org> which you have installed, but not
+loaded.  To load the package, type ‘pkg load image’ from the Octave prompt.
+
+=== [4] fallback plots ===
+error: Magick++ exception: Magick: Unable to open file (fig1_intensity.png) reported by magick/blob.c:3196 (OpenBlob)
+error: called from
+    __imwrite__ at line 221 column 3
+    imwrite at line 125 column 5
+    print at line 786 column 13
+    run_full at line 61 column 1
+octave:17> diary off
